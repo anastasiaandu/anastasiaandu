@@ -15,7 +15,7 @@ JavaScript(diving even deeper!), Node.js, TypeScript, React Native, GraphQL, Doc
 
 ### Connect with me 🔭
 
-https://www.linkedin.com/in/anastasiaandu 
+https://www.linkedin.com/in/anastasiaadebiyi
 
 <!--
 **anastasiaandu/anastasiaandu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
